@@ -8,6 +8,8 @@
 
 本章拆三件事：**响应长啥样、怎么流回来、怎么才算真说完**。
 
+![模型回话窗口：choices 说了啥、finish_reason 说完了没、usage 花了多少；HTTP 200 不等于说完了](../../figures/ch03-04-reply-window.png)
+
 ## 3.1 响应长啥样：choices 三件套
 
 ```json

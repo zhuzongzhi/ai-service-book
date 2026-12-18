@@ -13,10 +13,16 @@
 | --- | --- | --- |
 | `ch01-01-doc-pipeline.png` | 第 1 章 1.1 | 离线备书流水线：PDF → 解析 → 切块 → Embedding → 向量库 |
 | `ch02-01-envelope-letter.png` | 第 2 章 2.1 | 请求的两层皮：网关看信封，模型读信纸 |
+| `ch03-04-reply-window.png` | 第 3 章 导读 | 模型回话窗口：choices / finish_reason / usage 三件套，HTTP 200 ≠ 说完了 |
+| `ch04-04-model-restaurant.png` | 第 4 章 导读 | 模型餐厅六种点法：同步、多轮、异步、批量、缓存、路由 |
 | `ch05-01-gateway-hub.png` | 第 5 章 5.1 | AI 网关站岗，所有请求必经 |
 | `ch06-01-memory-kitchen.png` | 第 6 章 6.4 | 显存预算：权重 / KV Cache / 临时工作区 |
 | `ch07-01-library-rag.png` | 第 7 章 7.1 | 离线备书 + 管理员取片段 |
+| `ch08-03-tool-runner.png` | 第 8 章 导读 | 模型动嘴递纸条、跑腿小哥动手执行；MCP 与 Agent 循环 |
+| `ch09-04-error-triage.png` | 第 9 章 导读 | AI 急诊分诊台：先分清是谁的错，再决定处理动作 |
 | `ch10-01-trust-boundaries.png` | 第 10 章 10.1 | 六个信任边界 |
+| `ch11-03-observability-pipeline.png` | 第 11 章 导读 | 每站装秒表和记录仪；usage 与平台账单逐条对账 |
+| `ch12-03-road-signs.png` | 第 12 章 导读 | 路牌指南：新协议路标 + 稳定抽象地图 |
 
 ## Excalidraw 手绘风流程图
 
