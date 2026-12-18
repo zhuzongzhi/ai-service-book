@@ -67,13 +67,7 @@ MCP（Model Context Protocol）让不同应用用统一方式接工具和数据�
 | Client | Host 里的连接器 | 与每个 Server 保持一对一连接 |
 | Server | 提供能力的服务 | 数据库工具、文档检索、工单系统 |
 
-```mermaid
-flowchart LR
-    H["Host 应用"] --> C["MCP Client"] --> S["MCP Server"]
-    S --> T["tools 可调用的动作"]
-    S --> R["resources 可读取的资料"]
-    S --> P["prompts 预置提示模板"]
-```
+![MCP 三兄弟：Host 发起、Client 连接、Server 提供能力](../../figures/ch08-02-mcp-roles.png)
 
 握手三步：`initialize`（对版本、报能力）→ `tools/list`（发现有什么工具）→ `tools/call`（调用并拿结果）。传输方式常见有本地 stdio 和 HTTP 类长连接（细节看时效快照）。
 

@@ -23,12 +23,7 @@
 }
 ```
 
-```mermaid
-flowchart LR
-    RESP["一个响应"] --> CH["choices：它说了啥<br/>message/delta + finish_reason"]
-    RESP --> US["usage：这顿吃了多少 Token"]
-    RESP --> EX["id / model / 扩展字段<br/>排错对账的线索"]
-```
+![一个响应拆三块：choices、usage、id/model 等线索](../../figures/ch03-02-response-anatomy.png)
 
 三条提醒：`choices` 可能有多个（`n>1`），别只看第 0 个；同步用 `message`，流式用 `delta`；**HTTP 200 ≠ 生成成功**——内容可能被截断、被审核拦、或者压根是空的。
 
@@ -59,12 +54,7 @@ data: [DONE]
 
 HTTP 的 `chunked` 是传输层在「分块寄快递」，里面可以装普通 JSON、NDJSON 或 SSE。别把「分块」当「模型在流式输出」。
 
-```mermaid
-flowchart LR
-    NEED["要返回结果"] --> A["普通 JSON：全生成完再回<br/>简单，首字慢"]
-    NEED --> B["SSE：边生成边发事件<br/>体验好，要处理断流"]
-    NEED --> C["chunked / NDJSON：按块传<br/>每块内容含义自己定"]
-```
+![返回结果的三种装法：普通 JSON、SSE、chunked / NDJSON](../../figures/ch03-03-transport-choices.png)
 
 两个坑：中间代理缓冲会让 SSE 变「憋大招」；HTTP 流式没有标准的断线续传，重连后要不要重生成得自己定。兜底思路：记录已收内容 + 标记完整性 + 失败可降级重试。
 

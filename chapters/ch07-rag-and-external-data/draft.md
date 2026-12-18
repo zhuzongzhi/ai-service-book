@@ -50,16 +50,7 @@ Content-Type: application/json
 
 ## 7.3 检索器：先海选，再精排
 
-```mermaid
-flowchart LR
-    Q["用户问题"] --> W["问题改写（可选）"]
-    W --> F["权限 / 租户 / 时间过滤"]
-    F --> VEC["向量召回 Top-20"]
-    F --> KW["关键词 / BM25 召回（可选）"]
-    VEC --> MERGE["合并去重"]
-    KW --> MERGE
-    MERGE --> RR["重排 → Top-5"]
-```
+![检索链路：改写 → 过滤 → 双路召回 → 合并去重 → 重排](../../figures/ch07-02-retriever.png)
 
 | 召回方式 | 一句话 | 什么时候好用 |
 | --- | --- | --- |
