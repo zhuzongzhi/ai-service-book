@@ -47,15 +47,7 @@ flowchart LR
 
 AI 请求最大的特点是**先估价、后结算**：
 
-```mermaid
-flowchart LR
-    R["请求到达"] --> P["按输入长度 + max_tokens 预扣额度"]
-    P --> Q{"额度够吗？"}
-    Q -->|"不够"| D["429 + Retry-After"]
-    Q -->|"够"| F["转发上游"]
-    F --> S["按实际 usage 多退少补"]
-    S --> OK["记账完成"]
-```
+![先估价、后结算：先按输入长度 + max_tokens 预扣，再按实际 usage 多退少补](../../figures/ch05-02-precharge-settle.png)
 
 四条经验：预估宁紧勿松，但结算以 `usage` 为准；限流要分层（全局 / 租户 / 用户 / 模型）；429 带上 `Retry-After`，别让客户端瞎猜；429 不是「服务挂了」，是「请排队」，客户端要退避（第 9 章）。
 

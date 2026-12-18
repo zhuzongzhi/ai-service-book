@@ -104,23 +104,7 @@ TTFT ≈ 网络 + 排队 + 预填充
 
 ## 3.7 部分返回与流中断：半句话算不算答案
 
-```mermaid
-stateDiagram-v2
-    state "生成中" as Gen
-    state "已完成" as Done
-    state "已中断" as Cut
-    state "已取消" as Cancel
-    state "出错" as Err
-    [*] --> Gen: 收到首个 delta
-    Gen --> Done: 收到 finish_reason + [DONE]
-    Gen --> Cut: 连接断开
-    Gen --> Cancel: 用户取消 / 超时
-    Gen --> Err: 错误事件 / 5xx
-    Done --> [*]
-    Cut --> [*]: 保留已收，标记不完整
-    Cancel --> [*]
-    Err --> [*]
-```
+![流式响应的状态：收到首个 delta 才开始，没等到结束事件都不算完](../../figures/ch03-01-gen-states.png)
 
 四条处理原则：**没结束事件别当完整**（给话术「回答中途断了，要重试吗」）；**用户取消要发取消信号**，别让后端白算钱；**重试前想清幂等**（可能已计费、工具可能有副作用）；**记录已收内容 + finish_reason**，排查才有据。
 
