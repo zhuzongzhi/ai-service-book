@@ -1,0 +1,2 @@
+// 由 scripts/build-subtitles.mjs 自动生成，请勿手改
+window.SCHEDULE = {"total":33.9,"scenes":[{"start":0,"end":7.56},{"start":8.21,"end":14.94},{"start":15.59,"end":23.28},{"start":23.93,"end":33.9}],"cues":[{"start":0.6,"end":3.66},{"start":4.26,"end":7.56},{"start":8.81,"end":11.63},{"start":11.88,"end":14.94},{"start":16.19,"end":19.73},{"start":19.98,"end":23.28},{"start":24.53,"end":27.83},{"start":28.08,"end":32.9}]};

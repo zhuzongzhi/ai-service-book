@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1920, height=1080" />
+    <script src="assets/gsap.min.js"></script>
+    <link rel="stylesheet" href="assets/style.css" />
+    <link rel="stylesheet" href="assets/components.css" />
+  </head>
+  <body>
+    <!-- data-duration 与各 section 的 data-start/data-duration 由 build-subtitles.mjs 自动改写 -->
+    <div id="root" data-composition-id="main" data-start="0" data-duration="33.9" data-width="1920" data-height="1080">
+      <!-- 全局层（跨场景常驻，用 opacity 切换）：底色 / 散景 / 星空 / 冷暖色调 / 桌面 -->
+      <div id="bg"></div>
+      <div id="bokeh"></div>
+      <div id="stars"></div>
+      <div id="tint"></div>
+      <div id="warm"></div>
+      <div id="floor" class="floor"></div>
+
+      <!-- 段落 1：标题卡 → 三图标链路 -->
+      <section id="s1" class="clip scene" data-start="0.00" data-duration="9.12" data-track-index="0">
+        <div id="s1-rays" class="rays"></div>
+        <div id="s1-pt" class="particles" style="left: 560px; top: 200px" data-n="80" data-w="800" data-h="260"></div>
+        <div id="s1-title" class="tc-main" style="top: 230px; font-size: 132px; letter-spacing: 18px">一次提问的旅程</div>
+        <div id="s1-line" class="tc-line" style="top: 420px"></div>
+        <div id="s1-l1" class="lab" style="left: 480px; top: 475px">网关</div>
+        <div id="s1-l2" class="lab" style="left: 810px; top: 475px">推理集群</div>
+        <div id="s1-l3" class="lab" style="left: 1140px; top: 475px">流式</div>
+        <div id="s1-i1" class="ico" data-icon="shield" style="left: 370px; top: 530px; width: 220px; height: 220px"></div>
+        <div id="s1-i2" class="ico" data-icon="server" style="left: 850px; top: 530px; width: 220px; height: 220px"></div>
+        <div id="s1-i3" class="ico" data-icon="robot" style="left: 1330px; top: 530px; width: 220px; height: 220px"></div>
+        <div id="s1-ar1" class="flow-ar" style="left: 650px; top: 638px; width: 150px"></div>
+        <div id="s1-ar2" class="flow-ar" style="left: 1130px; top: 638px; width: 150px"></div>
+      </section>
+
+      <!-- 段落 2：网关 → 推理集群 → 模型面板 -->
+      <section id="s2" class="clip scene" data-start="6.17" data-duration="10.09" data-track-index="0">
+        <div id="s2-sl1" class="frame slot" style="left: 360px">① 网关</div>
+        <div id="s2-sl2" class="frame slot" style="left: 660px">② 推理集群</div>
+        <div id="s2-sl3" class="frame slot" style="left: 960px">③ 流式回话</div>
+        <div id="s2-panel" class="frame" style="left: 210px; top: 220px; width: 1500px; height: 520px">
+          <div id="s2-user" class="ico" data-icon="contacts" style="left: 50px; top: 160px; width: 150px; height: 150px"></div>
+          <div id="s2-ar1" class="flow-ar" style="left: 215px; top: 232px; width: 100px"></div>
+          <div id="s2-gw" class="ico" data-icon="shield" style="left: 330px; top: 120px; width: 200px; height: 200px"></div>
+          <div id="s2-id" class="frame chip gold" style="left: 295px; top: 385px">身份 ✓</div>
+          <div id="s2-quota" class="frame chip gold" style="left: 480px; top: 385px">额度 ✓</div>
+          <div id="s2-ar2" class="flow-ar" style="left: 570px; top: 232px; width: 110px"></div>
+          <div id="s2-sv1" class="ico" data-icon="server" style="left: 710px; top: 150px; width: 165px; height: 165px"></div>
+          <div id="s2-sv2" class="ico" data-icon="server" style="left: 885px; top: 105px; width: 165px; height: 165px"></div>
+          <div id="s2-sv3" class="ico" data-icon="server" style="left: 1060px; top: 150px; width: 165px; height: 165px"></div>
+          <div id="s2-svcap" class="frame chip gold" style="left: 878px; top: 350px">推理集群</div>
+          <div id="s2-ar3" class="flow-ar" style="left: 1235px; top: 232px; width: 85px"></div>
+          <div id="s2-pkt" class="dot" style="left: 585px; top: 222px; width: 22px; height: 22px; box-shadow: 0 0 16px 4px rgba(246,220,164,0.75)"></div>
+        </div>
+        <div id="s2-model" class="ico" data-icon="robot" style="left: 1540px; top: 360px; width: 165px; height: 165px"></div>
+      </section>
+
+      <!-- 段落 3：流式控制台 -->
+      <section id="s3" class="clip scene" data-start="13.31" data-duration="11.29" data-track-index="0">
+        <div id="s3-panel" class="frame chart" style="left: 240px; top: 190px; width: 1440px; height: 570px">
+          <div class="ch-title">流式响应 · 一个字一个字到达</div>
+          <svg style="left: 0; top: 0; width: 1440px; height: 570px" viewBox="0 0 1440 570">
+            <path d="M 320 270 C 480 270, 580 270, 740 270" stroke="rgba(226,189,120,0.6)" stroke-width="5" fill="none" stroke-dasharray="14 12" stroke-linecap="round"/>
+          </svg>
+          <div id="s3-mcap" class="v-lab" style="left: 20px; top: 392px; width: 320px; font-size: 28px">模型 · 逐字生成</div>
+          <div id="s3-t1" class="acid" style="left: 340px; top: 257px"></div>
+          <div id="s3-t2" class="acid" style="left: 340px; top: 257px"></div>
+          <div id="s3-t3" class="acid" style="left: 340px; top: 257px"></div>
+          <div id="s3-screen" class="frame screen" style="left: 760px; top: 100px; width: 610px; height: 390px">
+            <div id="s3-reply" class="typer" style="left: 40px; top: 110px; font-size: 64px; font-weight: 900; color: #f6dca4; letter-spacing: 4px; white-space: nowrap">你好，我在。</div>
+            <div id="s3-ttft" class="frame chip gold" style="left: 40px; top: 300px">首字到达 · TTFT</div>
+          </div>
+        </div>
+        <div id="s3-glow" class="halo" style="left: 260px; top: 300px; width: 320px; height: 320px"></div>
+        <div id="s3-model" class="ico" data-icon="robot" style="left: 310px; top: 350px; width: 220px; height: 220px"></div>
+      </section>
+
+      <!-- 段落 4：三张卡片 → 逐字大字 -->
+      <section id="s4" class="clip scene" data-start="21.65" data-duration="12.25" data-track-index="0">
+        <div id="s4-c1" class="frame card3" style="left: 150px; top: 235px; height: 500px">
+          <div class="c3-name">流式</div>
+          <div class="ico" data-icon="bolt" style="left: 145px; top: 120px; width: 190px; height: 190px"></div>
+          <div class="c3-tag">边生成<b>边返回</b></div>
+        </div>
+        <div id="s4-c2" class="frame card3" style="left: 720px; top: 235px; height: 500px">
+          <div class="c3-name">非确定</div>
+          <div class="ico" data-icon="graph" style="left: 145px; top: 120px; width: 190px; height: 190px"></div>
+          <div class="c3-tag">同问<b>未必同答</b></div>
+        </div>
+        <div id="s4-c3" class="frame card3" style="left: 1290px; top: 235px; height: 500px">
+          <div class="c3-name">上下文窗口</div>
+          <div class="ico" data-icon="doc" style="left: 145px; top: 120px; width: 190px; height: 190px"></div>
+          <div class="c3-tag">字数<b>有上限</b></div>
+        </div>
+        <div id="s4-dim" class="dimlayer" style="background: rgba(4, 5, 8, 0.9)"></div>
+        <div id="s4-icon" class="ico" data-icon="robot" style="left: 905px; top: 105px; width: 110px; height: 110px"></div>
+        <div id="s4-q" class="end-q typer" style="top: 430px">记住这三件麻烦事</div>
+      </section>
+
+      <div id="vignette"></div>
+      <div id="subs">
+      <!-- SUBS:BEGIN -->
+      <div id="sub-0" class="clip sub" data-start="0.6" data-duration="3.06" data-track-index="9"><span>你在窗口敲下一句话</span></div>
+      <div id="sub-1" class="clip sub" data-start="4.26" data-duration="3.06" data-track-index="9"><span>它要穿过一整条<em class="g">链路</em></span></div>
+      <div id="sub-2" class="clip sub" data-start="8.57" data-duration="3.06" data-track-index="9"><span><em class="g">网关</em>先查身份和额度</span></div>
+      <div id="sub-3" class="clip sub" data-start="11.88" data-duration="2.58" data-track-index="9"><span>再送进<em class="g">推理集群</em></span></div>
+      <div id="sub-4" class="clip sub" data-start="15.71" data-duration="3.54" data-track-index="9"><span>模型一个字一个字往外吐</span></div>
+      <div id="sub-5" class="clip sub" data-start="19.5" data-duration="3.30" data-track-index="9"><span>屏幕上才慢慢长出回答</span></div>
+      <div id="sub-6" class="clip sub" data-start="24.05" data-duration="3.78" data-track-index="9"><span><em class="g">流式</em>、<em class="g">非确定</em>、<em class="g">上下文窗口</em></span></div>
+      <div id="sub-7" class="clip sub hidden" data-start="28.08" data-duration="4.82" data-track-index="9"><span>记住这三件麻烦事</span></div>
+      <!-- SUBS:END -->
+      </div>
+      <div id="blackout"></div>
+    </div>
+
+    <script src="assets/schedule.js"></script>
+    <script src="assets/figures.js"></script>
+    <script src="assets/timeline.js"></script>
+    <script>
+      // 注册根时间轴（lint 要求内联注册）
+      window.__timelines = window.__timelines || {};
+      window.__timelines["main"] = window.__mainTimeline;
+      window.__mainTimeline.seek(0);
+    </script>
+  </body>
+</html>

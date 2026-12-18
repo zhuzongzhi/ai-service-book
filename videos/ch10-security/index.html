@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1920, height=1080" />
+    <script src="assets/gsap.min.js"></script>
+    <link rel="stylesheet" href="assets/style.css" />
+    <link rel="stylesheet" href="assets/components.css" />
+  </head>
+  <body>
+    <!-- data-duration 与各 section 的 data-start/data-duration 由 build-subtitles.mjs 自动改写 -->
+    <div id="root" data-composition-id="main" data-start="0" data-duration="33.18" data-width="1920" data-height="1080">
+      <div id="bg"></div>
+      <div id="bokeh"></div>
+      <div id="stars"></div>
+      <div id="tint"></div>
+      <div id="warm"></div>
+      <div id="floor" class="floor"></div>
+
+      <!-- 段落 1：标题卡 → 三图标链路 -->
+      <section id="s1" class="clip scene" data-start="0.00" data-duration="8.88" data-track-index="0">
+        <div id="s1-rays" class="rays"></div>
+        <div id="s1-pt" class="particles" style="left: 560px; top: 200px" data-n="80" data-w="800" data-h="260"></div>
+        <div id="s1-title" class="tc-main" style="top: 230px; font-size: 132px; letter-spacing: 18px">安全与隐私</div>
+        <div id="s1-line" class="tc-line" style="top: 420px"></div>
+        <div id="s1-l1" class="lab" style="left: 480px; top: 475px">边界</div>
+        <div id="s1-l2" class="lab" style="left: 810px; top: 475px">防线</div>
+        <div id="s1-l3" class="lab" style="left: 1140px; top: 475px">脱敏</div>
+        <div id="s1-i1" class="ico" data-icon="shield" style="left: 370px; top: 530px; width: 220px; height: 220px"></div>
+        <div id="s1-i2" class="ico" data-icon="lock" style="left: 850px; top: 530px; width: 220px; height: 220px"></div>
+        <div id="s1-i3" class="ico" data-icon="idcard" style="left: 1330px; top: 530px; width: 220px; height: 220px"></div>
+        <div id="s1-ar1" class="flow-ar" style="left: 650px; top: 638px; width: 150px"></div>
+        <div id="s1-ar2" class="flow-ar" style="left: 1130px; top: 638px; width: 150px"></div>
+      </section>
+
+      <!-- 段落 2：提示注入 流程面板 -->
+      <section id="s2" class="clip scene" data-start="5.93" data-duration="10.33" data-track-index="0">
+        <div id="s2-sl1" class="frame slot" style="left: 360px">① 外部资料</div>
+        <div id="s2-sl2" class="frame slot" style="left: 660px">② 提示注入</div>
+        <div id="s2-sl3" class="frame slot" style="left: 960px">③ 拦在外面</div>
+        <div id="s2-panel" class="frame" style="left: 210px; top: 220px; width: 1500px; height: 520px">
+          <div id="s2-doc" class="ico" data-icon="doc" style="left: 100px; top: 130px; width: 180px; height: 180px"></div>
+          <div id="s2-c1" class="frame chip gold" style="left: 106px; top: 330px">外部资料</div>
+          <div id="s2-inj" class="frame chip red" style="left: 290px; top: 95px">夹带指令</div>
+          <div id="s2-ar1" class="flow-ar" style="left: 320px; top: 223px; width: 200px"></div>
+          <div id="s2-cm" class="frame chip gold" style="left: 541px; top: 350px">模型照做了？</div>
+          <div id="s2-ar2" class="flow-ar" style="left: 790px; top: 223px; width: 120px"></div>
+          <div id="s2-tool" class="ico" data-icon="gear" style="left: 960px; top: 140px; width: 170px; height: 170px"></div>
+          <div id="s2-ct" class="frame chip gold" style="left: 946px; top: 350px">工具与数据</div>
+          <div id="s2-ar3" class="flow-ar" style="left: 1170px; top: 223px; width: 80px"></div>
+          <div id="s2-cg" class="frame chip gold" style="left: 1286px; top: 350px">拦在外面</div>
+        </div>
+        <div id="s2-model" class="ico" data-icon="robot" style="left: 770px; top: 350px; width: 190px; height: 190px"></div>
+        <div id="s2-gate" class="ico" data-icon="shield" style="left: 1500px; top: 360px; width: 160px; height: 160px"></div>
+      </section>
+
+      <!-- 段落 3：安全防线 控制台 -->
+      <section id="s3" class="clip scene" data-start="13.31" data-duration="10.81" data-track-index="0">
+        <div id="s3-panel" class="frame chart" style="left: 240px; top: 190px; width: 1440px; height: 570px">
+          <div class="ch-title">四道防线 · 管住进和出</div>
+          <div id="s3-d1" class="frame chip gold" style="left: 400px; top: 100px">入口检测</div>
+          <div id="s3-a1" class="flow-ar" style="left: 584px; top: 126px; width: 40px"></div>
+          <div id="s3-d2" class="frame chip gold" style="left: 640px; top: 100px">提示护栏</div>
+          <div id="s3-a2" class="flow-ar" style="left: 824px; top: 126px; width: 40px"></div>
+          <div id="s3-d3" class="frame chip gold" style="left: 880px; top: 100px">输出审核</div>
+          <div id="s3-a3" class="flow-ar" style="left: 1064px; top: 126px; width: 40px"></div>
+          <div id="s3-d4" class="frame chip gold" style="left: 1120px; top: 100px">工具白名单</div>
+          <div id="s3-raw" class="frame chip grey" style="left: 420px; top: 280px">敏感原文</div>
+          <div id="s3-ar1" class="flow-ar" style="left: 612px; top: 306px; width: 70px"></div>
+          <div id="s3-mask" class="frame chip gold" style="left: 704px; top: 280px">已脱敏</div>
+          <div id="s3-ar2" class="flow-ar" style="left: 866px; top: 306px; width: 50px"></div>
+          <div id="s3-out" class="frame chip gold" style="left: 938px; top: 280px">可以出门</div>
+          <div id="s3-audit" class="frame chip grey" style="left: 420px; top: 400px">全程留痕可审计</div>
+        </div>
+        <div id="s3-glow" class="halo" style="left: 260px; top: 300px; width: 320px; height: 320px"></div>
+        <div id="s3-icon" class="ico" data-icon="shield" style="left: 310px; top: 350px; width: 220px; height: 220px"></div>
+      </section>
+
+      <!-- 段落 4：三张卡片 → 逐字大字 -->
+      <section id="s4" class="clip scene" data-start="21.17" data-duration="12.01" data-track-index="0">
+        <div id="s4-c1" class="frame card3" style="left: 150px; top: 235px; height: 500px">
+          <div class="c3-name">边界</div>
+          <div class="ico" data-icon="shield" style="left: 145px; top: 120px; width: 190px; height: 190px"></div>
+          <div class="c3-tag">先划清<b>信任</b></div>
+        </div>
+        <div id="s4-c2" class="frame card3" style="left: 720px; top: 235px; height: 500px">
+          <div class="c3-name">脱敏</div>
+          <div class="ico" data-icon="idcard" style="left: 145px; top: 120px; width: 190px; height: 190px"></div>
+          <div class="c3-tag">隐去<b>敏感信息</b></div>
+        </div>
+        <div id="s4-c3" class="frame card3" style="left: 1290px; top: 235px; height: 500px">
+          <div class="c3-name">审计</div>
+          <div class="ico" data-icon="doc" style="left: 145px; top: 120px; width: 190px; height: 190px"></div>
+          <div class="c3-tag">全程<b>留痕</b></div>
+        </div>
+        <div id="s4-dim" class="dimlayer" style="background: rgba(4, 5, 8, 0.9)"></div>
+        <div id="s4-icon" class="ico" data-icon="shield" style="left: 905px; top: 105px; width: 110px; height: 110px"></div>
+        <div id="s4-q" class="end-q typer" style="top: 430px">安全这根弦别松开</div>
+      </section>
+
+      <div id="vignette"></div>
+      <div id="subs">
+      <!-- SUBS:BEGIN -->
+      <div id="sub-0" class="clip sub" data-start="0.6" data-duration="3.06" data-track-index="9"><span>信任不能只靠一道墙</span></div>
+      <div id="sub-1" class="clip sub" data-start="4.26" data-duration="2.82" data-track-index="9"><span>要划出好几道<em class="g">边界</em></span></div>
+      <div id="sub-2" class="clip sub" data-start="8.33" data-duration="3.06" data-track-index="9"><span>提示<em class="g">注入</em>像夹带纸条</span></div>
+      <div id="sub-3" class="clip sub" data-start="11.64" data-duration="2.82" data-track-index="9"><span>把指令藏在资料里</span></div>
+      <div id="sub-4" class="clip sub" data-start="15.71" data-duration="3.06" data-track-index="9"><span>四道<em class="g">防线</em>管住进和出</span></div>
+      <div id="sub-5" class="clip sub" data-start="19.02" data-duration="3.30" data-track-index="9"><span>敏感信息先<em class="g">脱敏</em>再出门</span></div>
+      <div id="sub-6" class="clip sub" data-start="23.57" data-duration="3.54" data-track-index="9"><span><em class="g">边界</em>、闸门、<em class="g">脱敏</em>和<em class="g">审计</em></span></div>
+      <div id="sub-7" class="clip sub hidden" data-start="27.36" data-duration="4.82" data-track-index="9"><span>安全这根弦别松开</span></div>
+      <!-- SUBS:END -->
+      </div>
+      <div id="blackout"></div>
+    </div>
+
+    <script src="assets/schedule.js"></script>
+    <script src="assets/figures.js"></script>
+    <script src="assets/timeline.js"></script>
+    <script>
+      window.__timelines = window.__timelines || {};
+      window.__timelines["main"] = window.__mainTimeline;
+      window.__mainTimeline.seek(0);
+    </script>
+  </body>
+</html>

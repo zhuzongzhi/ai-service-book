@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1920, height=1080" />
+    <script src="assets/gsap.min.js"></script>
+    <link rel="stylesheet" href="assets/style.css" />
+    <link rel="stylesheet" href="assets/components.css" />
+  </head>
+  <body>
+    <!-- data-duration 与各 section 的 data-start/data-duration 由 build-subtitles.mjs 自动改写 -->
+    <div id="root" data-composition-id="main" data-start="0" data-duration="33.9" data-width="1920" data-height="1080">
+      <div id="bg"></div>
+      <div id="bokeh"></div>
+      <div id="stars"></div>
+      <div id="tint"></div>
+      <div id="warm"></div>
+      <div id="floor" class="floor"></div>
+
+      <!-- 段落 1：标题卡 → 三图标链路 -->
+      <section id="s1" class="clip scene" data-start="0.00" data-duration="9.36" data-track-index="0">
+        <div id="s1-rays" class="rays"></div>
+        <div id="s1-pt" class="particles" style="left: 560px; top: 200px" data-n="80" data-w="800" data-h="260"></div>
+        <div id="s1-title" class="tc-main" style="top: 230px; font-size: 132px; letter-spacing: 18px">调用模式</div>
+        <div id="s1-line" class="tc-line" style="top: 420px"></div>
+        <div id="s1-l1" class="lab" style="left: 480px; top: 475px">同步</div>
+        <div id="s1-l2" class="lab" style="left: 810px; top: 475px">异步</div>
+        <div id="s1-l3" class="lab" style="left: 1140px; top: 475px">缓存</div>
+        <div id="s1-i1" class="ico" data-icon="clock" style="left: 370px; top: 530px; width: 220px; height: 220px"></div>
+        <div id="s1-i2" class="ico" data-icon="bolt" style="left: 850px; top: 530px; width: 220px; height: 220px"></div>
+        <div id="s1-i3" class="ico" data-icon="warehouse" style="left: 1330px; top: 530px; width: 220px; height: 220px"></div>
+        <div id="s1-ar1" class="flow-ar" style="left: 650px; top: 638px; width: 150px"></div>
+        <div id="s1-ar2" class="flow-ar" style="left: 1130px; top: 638px; width: 150px"></div>
+      </section>
+
+      <!-- 段落 2：同步 / 多轮 / 批量 三列面板 -->
+      <section id="s2" class="clip scene" data-start="6.41" data-duration="10.33" data-track-index="0">
+        <div id="s2-sl1" class="frame slot" style="left: 360px">① 同步</div>
+        <div id="s2-sl2" class="frame slot" style="left: 660px">② 多轮</div>
+        <div id="s2-sl3" class="frame slot" style="left: 960px">③ 批量</div>
+        <div id="s2-panel" class="frame" style="left: 210px; top: 220px; width: 1500px; height: 520px">
+          <div id="s2-i2" class="ico" data-icon="chat" style="left: 675px; top: 55px; width: 190px; height: 190px"></div>
+          <div id="s2-c2" class="frame chip gold" style="left: 686px; top: 285px">多轮</div>
+          <div id="s2-n2" class="chip mini" style="left: 696px; top: 362px">带上前文</div>
+          <div id="s2-i3" class="ico" data-icon="cube" style="left: 1155px; top: 55px; width: 190px; height: 190px"></div>
+          <div id="s2-c3" class="frame chip gold" style="left: 1196px; top: 285px">批量</div>
+          <div id="s2-n3" class="chip mini" style="left: 1163px; top: 362px">打包慢慢跑</div>
+          <div id="s2-c1" class="frame chip gold" style="left: 236px; top: 285px">同步</div>
+          <div id="s2-n1" class="chip mini" style="left: 216px; top: 362px">一问一答</div>
+        </div>
+        <div id="s2-i1" class="ico" data-icon="clock" style="left: 405px; top: 275px; width: 190px; height: 190px"></div>
+      </section>
+
+      <!-- 段落 3：省时间的招 控制台 -->
+      <section id="s3" class="clip scene" data-start="13.79" data-duration="11.29" data-track-index="0">
+        <div id="s3-panel" class="frame chart" style="left: 240px; top: 190px; width: 1440px; height: 570px">
+          <div class="ch-title">省时间的招 · 异步、缓存、路由</div>
+          <div id="s3-dot" class="dot" style="left: 385px; top: 137px; width: 22px; height: 22px"></div>
+          <div id="s3-r1" class="frame chip gold" style="left: 430px; top: 115px">异步回调</div>
+          <div id="s3-n1" class="chip mini" style="left: 680px; top: 127px">先走后取 不用干等</div>
+          <div id="s3-r2" class="frame chip gold" style="left: 430px; top: 225px">缓存命中</div>
+          <div id="s3-n2" class="chip mini" style="left: 680px; top: 237px">同样的问复用答案</div>
+          <div id="s3-r3" class="frame chip gold" style="left: 430px; top: 335px">路由选择</div>
+          <div id="s3-n3" class="chip mini" style="left: 680px; top: 347px">按规则挑最合适</div>
+        </div>
+        <div id="s3-glow" class="halo" style="left: 260px; top: 300px; width: 320px; height: 320px"></div>
+        <div id="s3-icon" class="ico" data-icon="clock" style="left: 310px; top: 350px; width: 220px; height: 220px"></div>
+      </section>
+
+      <!-- 段落 4：三张卡片 → 逐字大字 -->
+      <section id="s4" class="clip scene" data-start="22.13" data-duration="11.77" data-track-index="0">
+        <div id="s4-c1" class="frame card3" style="left: 150px; top: 235px; height: 500px">
+          <div class="c3-name">同步</div>
+          <div class="ico" data-icon="clock" style="left: 145px; top: 120px; width: 190px; height: 190px"></div>
+          <div class="c3-tag">一问<b>一答</b></div>
+        </div>
+        <div id="s4-c2" class="frame card3" style="left: 720px; top: 235px; height: 500px">
+          <div class="c3-name">异步</div>
+          <div class="ico" data-icon="bolt" style="left: 145px; top: 120px; width: 190px; height: 190px"></div>
+          <div class="c3-tag">先走<b>后取</b></div>
+        </div>
+        <div id="s4-c3" class="frame card3" style="left: 1290px; top: 235px; height: 500px">
+          <div class="c3-name">缓存</div>
+          <div class="ico" data-icon="warehouse" style="left: 145px; top: 120px; width: 190px; height: 190px"></div>
+          <div class="c3-tag">同问<b>复用</b></div>
+        </div>
+        <div id="s4-dim" class="dimlayer" style="background: rgba(4, 5, 8, 0.9)"></div>
+        <div id="s4-icon" class="ico" data-icon="clock" style="left: 905px; top: 105px; width: 110px; height: 110px"></div>
+        <div id="s4-q" class="end-q typer" style="top: 430px">选对方式事半功倍</div>
+      </section>
+
+      <div id="vignette"></div>
+      <div id="subs">
+      <!-- SUBS:BEGIN -->
+      <div id="sub-0" class="clip sub" data-start="0.6" data-duration="3.06" data-track-index="9"><span>调用模型有多种姿势</span></div>
+      <div id="sub-1" class="clip sub" data-start="4.26" data-duration="3.30" data-track-index="9"><span>先看最常见的<em class="g">同步</em>等待</span></div>
+      <div id="sub-2" class="clip sub" data-start="8.81" data-duration="2.82" data-track-index="9"><span><em class="g">同步</em>就是一问一答</span></div>
+      <div id="sub-3" class="clip sub" data-start="11.88" data-duration="3.06" data-track-index="9"><span><em class="g">多轮</em>对话要带上前文</span></div>
+      <div id="sub-4" class="clip sub" data-start="16.19" data-duration="3.54" data-track-index="9"><span><em class="g">异步</em>回调能省下等待时间</span></div>
+      <div id="sub-5" class="clip sub" data-start="19.98" data-duration="3.30" data-track-index="9"><span>命中<em class="g">缓存</em>又快还能省钱</span></div>
+      <div id="sub-6" class="clip sub" data-start="24.53" data-duration="3.30" data-track-index="9"><span><em class="g">同步</em>、<em class="g">异步</em>、<em class="g">缓存</em>三招</span></div>
+      <div id="sub-7" class="clip sub hidden" data-start="28.08" data-duration="4.82" data-track-index="9"><span>选对方式事半功倍</span></div>
+      <!-- SUBS:END -->
+      </div>
+      <div id="blackout"></div>
+    </div>
+
+    <script src="assets/schedule.js"></script>
+    <script src="assets/figures.js"></script>
+    <script src="assets/timeline.js"></script>
+    <script>
+      window.__timelines = window.__timelines || {};
+      window.__timelines["main"] = window.__mainTimeline;
+      window.__mainTimeline.seek(0);
+    </script>
+  </body>
+</html>

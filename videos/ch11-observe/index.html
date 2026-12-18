@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1920, height=1080" />
+    <script src="assets/gsap.min.js"></script>
+    <link rel="stylesheet" href="assets/style.css" />
+    <link rel="stylesheet" href="assets/components.css" />
+  </head>
+  <body>
+    <!-- data-duration 与各 section 的 data-start/data-duration 由 build-subtitles.mjs 自动改写 -->
+    <div id="root" data-composition-id="main" data-start="0" data-duration="32.7" data-width="1920" data-height="1080">
+      <div id="bg"></div>
+      <div id="bokeh"></div>
+      <div id="stars"></div>
+      <div id="tint"></div>
+      <div id="warm"></div>
+      <div id="floor" class="floor"></div>
+
+      <!-- 段落 1：标题卡 → 三图标链路 -->
+      <section id="s1" class="clip scene" data-start="0.00" data-duration="8.64" data-track-index="0">
+        <div id="s1-rays" class="rays"></div>
+        <div id="s1-pt" class="particles" style="left: 560px; top: 200px" data-n="80" data-w="800" data-h="260"></div>
+        <div id="s1-title" class="tc-main" style="top: 230px; font-size: 132px; letter-spacing: 18px">可观测性</div>
+        <div id="s1-line" class="tc-line" style="top: 420px"></div>
+        <div id="s1-l1" class="lab" style="left: 480px; top: 475px">秒表</div>
+        <div id="s1-l2" class="lab" style="left: 810px; top: 475px">账本</div>
+        <div id="s1-l3" class="lab" style="left: 1140px; top: 475px">容量</div>
+        <div id="s1-i1" class="ico" data-icon="clock" style="left: 370px; top: 530px; width: 220px; height: 220px"></div>
+        <div id="s1-i2" class="ico" data-icon="bank" style="left: 850px; top: 530px; width: 220px; height: 220px"></div>
+        <div id="s1-i3" class="ico" data-icon="graph" style="left: 1330px; top: 530px; width: 220px; height: 220px"></div>
+        <div id="s1-ar1" class="flow-ar" style="left: 650px; top: 638px; width: 150px"></div>
+        <div id="s1-ar2" class="flow-ar" style="left: 1130px; top: 638px; width: 150px"></div>
+      </section>
+
+      <!-- 段落 2：全链路埋点 流程面板 -->
+      <section id="s2" class="clip scene" data-start="5.69" data-duration="10.09" data-track-index="0">
+        <div id="s2-sl1" class="frame slot" style="left: 360px">① 秒表</div>
+        <div id="s2-sl2" class="frame slot" style="left: 660px">② 耗时</div>
+        <div id="s2-sl3" class="frame slot" style="left: 960px">③ 账本</div>
+        <div id="s2-panel" class="frame" style="left: 210px; top: 220px; width: 1500px; height: 520px">
+          <div id="s2-s1" class="acid" style="left: 182px; top: 88px"></div>
+          <div id="s2-s2" class="acid" style="left: 542px; top: 88px"></div>
+          <div id="s2-s3" class="acid" style="left: 902px; top: 88px"></div>
+          <div id="s2-s4" class="acid" style="left: 1262px; top: 88px"></div>
+          <div id="s2-gw" class="ico" data-icon="clock" style="left: 110px; top: 120px; width: 170px; height: 170px"></div>
+          <div id="s2-c1" class="frame chip gold" style="left: 141px; top: 320px">网关</div>
+          <div id="s2-ar1" class="flow-ar" style="left: 300px; top: 203px; width: 150px"></div>
+          <div id="s2-sv" class="ico" data-icon="graph" style="left: 470px; top: 120px; width: 170px; height: 170px"></div>
+          <div id="s2-c2" class="frame chip gold" style="left: 501px; top: 320px">推理</div>
+          <div id="s2-ar2" class="flow-ar" style="left: 660px; top: 203px; width: 150px"></div>
+          <div id="s2-bolt" class="ico" data-icon="bolt" style="left: 830px; top: 120px; width: 170px; height: 170px"></div>
+          <div id="s2-c3" class="frame chip gold" style="left: 861px; top: 320px">回传</div>
+          <div id="s2-ar3" class="flow-ar" style="left: 1020px; top: 203px; width: 150px"></div>
+          <div id="s2-c4" class="frame chip gold" style="left: 1221px; top: 320px">账本</div>
+          <div id="s2-b1" style="left: 95px; top: 405px; width: 200px; height: 18px; background: linear-gradient(90deg, #a8783c, #f6dca4); border-radius: 9px; transform-origin: 50% 50%"></div>
+          <div id="s2-b2" style="left: 455px; top: 405px; width: 200px; height: 18px; background: linear-gradient(90deg, #a8783c, #f6dca4); border-radius: 9px; transform-origin: 50% 50%"></div>
+          <div id="s2-b3" style="left: 815px; top: 405px; width: 200px; height: 18px; background: linear-gradient(90deg, #a8783c, #f6dca4); border-radius: 9px; transform-origin: 50% 50%"></div>
+          <div id="s2-b4" style="left: 1175px; top: 405px; width: 200px; height: 18px; background: linear-gradient(90deg, #a8783c, #f6dca4); border-radius: 9px; transform-origin: 50% 50%"></div>
+        </div>
+        <div id="s2-lib" class="ico" data-icon="bank" style="left: 1400px; top: 340px; width: 170px; height: 170px"></div>
+      </section>
+
+      <!-- 段落 3：用量账本 控制台 -->
+      <section id="s3" class="clip scene" data-start="12.83" data-duration="10.81" data-track-index="0">
+        <div id="s3-panel" class="frame chart" style="left: 240px; top: 190px; width: 1440px; height: 570px">
+          <div class="ch-title">用量账本 · 逐笔对清楚</div>
+          <div id="s3-r1" class="frame chip gold" style="left: 420px; top: 95px">输入用量</div>
+          <div id="s3-r2" class="frame chip gold" style="left: 420px; top: 185px">输出用量</div>
+          <div id="s3-r3" class="frame chip gold" style="left: 420px; top: 275px">合计对账</div>
+          <div id="s3-sum" class="frame chip gold" style="left: 620px; top: 140px">笔笔对上</div>
+          <div id="s3-cap" class="frame chip red" style="left: 620px; top: 275px">容量吃紧</div>
+          <div id="s3-ar" class="flow-ar" style="left: 808px; top: 301px; width: 50px"></div>
+          <div id="s3-fuse" class="frame chip gold" style="left: 880px; top: 275px">熔断降级</div>
+        </div>
+        <div id="s3-glow" class="halo" style="left: 260px; top: 300px; width: 320px; height: 320px"></div>
+        <div id="s3-icon" class="ico" data-icon="bank" style="left: 310px; top: 350px; width: 220px; height: 220px"></div>
+      </section>
+
+      <!-- 段落 4：三张卡片 → 逐字大字 -->
+      <section id="s4" class="clip scene" data-start="20.69" data-duration="12.01" data-track-index="0">
+        <div id="s4-c1" class="frame card3" style="left: 150px; top: 235px; height: 500px">
+          <div class="c3-name">耗时</div>
+          <div class="ico" data-icon="clock" style="left: 145px; top: 120px; width: 190px; height: 190px"></div>
+          <div class="c3-tag">每站<b>秒表</b></div>
+        </div>
+        <div id="s4-c2" class="frame card3" style="left: 720px; top: 235px; height: 500px">
+          <div class="c3-name">用量</div>
+          <div class="ico" data-icon="graph" style="left: 145px; top: 120px; width: 190px; height: 190px"></div>
+          <div class="c3-tag">逐笔<b>对账</b></div>
+        </div>
+        <div id="s4-c3" class="frame card3" style="left: 1290px; top: 235px; height: 500px">
+          <div class="c3-name">熔断</div>
+          <div class="ico" data-icon="lock" style="left: 145px; top: 120px; width: 190px; height: 190px"></div>
+          <div class="c3-tag">熔断<b>降级</b></div>
+        </div>
+        <div id="s4-dim" class="dimlayer" style="background: rgba(4, 5, 8, 0.9)"></div>
+        <div id="s4-icon" class="ico" data-icon="bank" style="left: 905px; top: 105px; width: 110px; height: 110px"></div>
+        <div id="s4-q" class="end-q typer" style="top: 430px">看得清才算管得住</div>
+      </section>
+
+      <div id="vignette"></div>
+      <div id="subs">
+      <!-- SUBS:BEGIN -->
+      <div id="sub-0" class="clip sub" data-start="0.6" data-duration="3.06" data-track-index="9"><span>一次请求到底慢在哪</span></div>
+      <div id="sub-1" class="clip sub" data-start="4.26" data-duration="2.58" data-track-index="9"><span>得靠记录仪说话</span></div>
+      <div id="sub-2" class="clip sub" data-start="8.09" data-duration="3.06" data-track-index="9"><span>每一站都放一块<em class="g">秒表</em></span></div>
+      <div id="sub-3" class="clip sub" data-start="11.4" data-duration="2.58" data-track-index="9"><span>每段<em class="g">耗时</em>都看清</span></div>
+      <div id="sub-4" class="clip sub" data-start="15.23" data-duration="3.30" data-track-index="9"><span>用量<em class="g">账本</em>要逐笔对清楚</span></div>
+      <div id="sub-5" class="clip sub" data-start="18.78" data-duration="3.06" data-track-index="9"><span><em class="g">容量</em>吃紧就<em class="g">熔断</em>降级</span></div>
+      <div id="sub-6" class="clip sub" data-start="23.09" data-duration="3.54" data-track-index="9"><span><em class="g">秒表</em>、<em class="g">账本</em>、<em class="g">熔断</em>与<em class="g">门禁</em></span></div>
+      <div id="sub-7" class="clip sub hidden" data-start="26.88" data-duration="4.82" data-track-index="9"><span>看得清才算管得住</span></div>
+      <!-- SUBS:END -->
+      </div>
+      <div id="blackout"></div>
+    </div>
+
+    <script src="assets/schedule.js"></script>
+    <script src="assets/figures.js"></script>
+    <script src="assets/timeline.js"></script>
+    <script>
+      window.__timelines = window.__timelines || {};
+      window.__timelines["main"] = window.__mainTimeline;
+      window.__mainTimeline.seek(0);
+    </script>
+  </body>
+</html>

@@ -1,0 +1,207 @@
+/* ========== RSI 专用组件（与减脂版共用 style.css 的配色、字体与基础组件） ========== */
+.overlay { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; overflow: visible; pointer-events: none; }
+.draw { stroke-dasharray: 1; stroke-dashoffset: 1; }
+.glowline { filter: drop-shadow(0 0 10px rgba(246, 220, 164, 0.85)); }
+#subs .sub.hidden { display: none; }
+
+/* 全局层 */
+#stars { position: absolute; inset: 0; opacity: 0;
+  -webkit-mask-image: radial-gradient(ellipse 62% 66% at 50% 42%, #000 45%, transparent 100%);
+  mask-image: radial-gradient(ellipse 62% 66% at 50% 42%, #000 45%, transparent 100%); }
+#stars i { position: absolute; border-radius: 50%; background: #fff6df; box-shadow: 0 0 6px rgba(255, 246, 223, 0.8); }
+#warm { position: absolute; inset: 0; opacity: 0; background: radial-gradient(ellipse at 50% 45%, rgba(255, 190, 110, 0.2), rgba(110, 60, 20, 0.28)); }
+.flash { position: absolute; inset: 0; z-index: 30; background: radial-gradient(circle at 78% 10%, #fff 0%, rgba(255, 240, 210, 0.85) 30%, rgba(255, 220, 160, 0.2) 70%); opacity: 0; }
+
+/* 场景 1 */
+.ver { position: absolute; width: 220px; text-align: center; font-size: 46px; font-weight: 900; color: var(--gold-hi); font-style: italic; }
+.codewin .dots { position: absolute; left: 26px; top: 22px; display: flex; gap: 12px; }
+.codewin .dots i { width: 14px; height: 14px; border-radius: 50%; background: rgba(226, 189, 120, 0.55); }
+.code-line { position: absolute; left: 44px; font-family: "DejaVu Sans Mono", monospace; font-size: 30px; color: var(--cream); white-space: pre; }
+.code-line:first-of-type { color: var(--gold-hi); }
+.big-rsi { font-size: 250px; letter-spacing: 46px; }
+#s1-head { position: absolute; inset: 0; }
+.node { position: absolute; width: 24px; height: 24px; border-radius: 50%; border: 3px solid var(--gold); background: #111; }
+.dot { position: absolute; width: 28px; height: 28px; border-radius: 50%; background: var(--gold-hi); box-shadow: 0 0 22px 6px rgba(246, 220, 164, 0.75); }
+
+/* 场景 2 */
+.slot { position: absolute; top: 108px; width: 280px; height: 64px; line-height: 60px; text-align: center; font-size: 32px; font-weight: 700; color: var(--dim); }
+.glass {
+  position: absolute; border: 2px solid rgba(190, 215, 255, 0.55); border-radius: 6px;
+  background: linear-gradient(135deg, rgba(170, 200, 255, 0.1), rgba(255, 255, 255, 0.03) 40%, rgba(170, 200, 255, 0.08));
+  box-shadow: inset 0 0 40px rgba(170, 200, 255, 0.12), 0 0 30px rgba(170, 200, 255, 0.12);
+}
+.glass::before { content: ""; position: absolute; inset: 0;
+  background: linear-gradient(115deg, transparent 28%, rgba(255, 255, 255, 0.16) 32%, transparent 36%, transparent 58%, rgba(255, 255, 255, 0.09) 60%, transparent 63%); }
+.plate { width: 340px; text-align: center; font-size: 30px; font-weight: 700; padding: 6px 0; color: var(--gold); }
+.score { width: 150px; height: 110px; }
+.score small { position: absolute; left: 0; right: 0; top: 8px; text-align: center; font-size: 20px; color: var(--dim); }
+.score .num { position: absolute; left: 0; right: 0; top: 30px; text-align: center; font-size: 58px; font-weight: 900; color: var(--cream); }
+.score .num.red { color: #ec5a3f; text-shadow: 0 6px 0 rgba(217, 88, 63, 0.6), 0 12px 0 rgba(217, 88, 63, 0.3); }
+.paint { position: absolute; width: 18px; height: 18px; border-radius: 50%; background: #e0553a; }
+.code-mini { position: absolute; font-family: "DejaVu Sans Mono", monospace; font-size: 24px; color: rgba(243, 234, 216, 0.75); white-space: nowrap; }
+.pawn.sm { width: 100px; height: 128px; }
+.pawn.sm .p-head { left: 28px; width: 44px; height: 44px; }
+.pawn.sm .p-body { top: 50px; width: 100px; height: 78px; }
+.formula-box { position: absolute; overflow: hidden;
+  -webkit-mask-image: linear-gradient(180deg, transparent, #000 18%, #000 82%, transparent);
+  mask-image: linear-gradient(180deg, transparent, #000 18%, #000 82%, transparent); }
+.flist div { height: 60px; line-height: 60px; font-size: 30px; color: var(--cream); white-space: nowrap; }
+.flist b { color: var(--gold-hi); margin-left: 10px; }
+.blankpaper { position: absolute; background: linear-gradient(175deg, #f3e9d3, #e7d9bb); border-radius: 6px; box-shadow: 0 24px 50px rgba(0, 0, 0, 0.5); }
+.cursor { position: absolute; left: 40px; top: 44px; width: 4px; height: 46px; background: var(--ink); }
+.qmark { position: absolute; font-size: 120px; font-weight: 900; font-style: italic; color: var(--gold-hi); text-shadow: 0 0 24px rgba(246, 220, 164, 0.5); }
+
+/* 场景 3 */
+.shards { position: absolute; }
+.shards .shard { position: absolute; left: 0; top: 0; width: 100%; height: 100%; }
+.glass-shards .shard { background: linear-gradient(135deg, rgba(190, 215, 255, 0.32), rgba(255, 255, 255, 0.08) 45%, rgba(190, 215, 255, 0.26)); }
+.mirror-shards .shard { background: linear-gradient(160deg, rgba(220, 228, 245, 0.45), rgba(60, 66, 86, 0.6) 45%, rgba(230, 210, 160, 0.4)); }
+.coin { position: absolute; width: 34px; height: 34px; border-radius: 50%;
+  background: radial-gradient(circle at 40% 35%, #fff1cf 0%, #e8c27c 50%, #a8783c 100%); box-shadow: 0 0 14px rgba(246, 220, 164, 0.7), inset 0 0 0 4px rgba(120, 80, 30, 0.35); }
+.pixels { position: absolute; width: 100px; height: 128px; }
+.pixels i { position: absolute; background: #9a9ea6; }
+.puff { position: absolute; left: 925px; top: 330px; width: 70px; height: 70px; border-radius: 50%; background: radial-gradient(circle, rgba(140, 140, 150, 0.6), rgba(90, 90, 100, 0)); }
+.sig { position: absolute; width: 46px; border-radius: 6px; background: linear-gradient(180deg, var(--gold-hi), #a8783c); transform-origin: 50% 100%; box-shadow: 0 0 16px rgba(246, 220, 164, 0.35); }
+#s3-eye { position: absolute; left: 460px; top: 290px; width: 1000px; height: 460px; }
+.eye-ball { position: absolute; inset: 0; clip-path: ellipse(50% 50% at 50% 50%); }
+.eye-bg { position: absolute; inset: 0; background: radial-gradient(ellipse at 50% 50%, #3a0c08 0%, #160406 70%); }
+.eye-rings { position: absolute; left: 50%; top: 50%; width: 0; height: 0; }
+.eye-rings .ring { position: absolute; left: 0; top: 0; width: 0; height: 0; transform-origin: 0 0; }
+.eye-rings b { position: absolute; left: -10px; top: -15px; width: 20px; text-align: center; font-family: "DejaVu Sans Mono", monospace; font-size: 26px; font-weight: 400; color: rgba(236, 106, 80, 0.85); }
+.eye-rings .r1 b { color: rgba(246, 180, 120, 0.7); }
+.iris { position: absolute; left: 380px; top: 110px; width: 240px; height: 240px; border-radius: 50%;
+  background: radial-gradient(circle, #ffb380 0%, #d9583f 42%, #5a1208 74%, rgba(90, 18, 8, 0) 76%); }
+.pupil { position: absolute; left: 455px; top: 185px; width: 90px; height: 90px; border-radius: 50%;
+  background: radial-gradient(circle, #ff6a4a 0%, #a01a0c 55%, #200404 100%); box-shadow: 0 0 50px 16px rgba(255, 70, 40, 0.7); }
+.eye-line { position: absolute; inset: 0; border: 3px solid rgba(236, 106, 80, 0.85); border-radius: 50%; box-shadow: 0 0 40px rgba(236, 106, 80, 0.45); }
+
+/* 场景 4 */
+.spectrum { position: absolute; border-radius: 50%;
+  background: conic-gradient(from 0deg, rgba(255, 140, 90, 0.55), rgba(255, 200, 110, 0.6), rgba(255, 236, 170, 0.55), rgba(150, 205, 255, 0.45), rgba(205, 150, 255, 0.45), rgba(255, 140, 90, 0.55));
+  -webkit-mask-image: radial-gradient(circle, transparent 50%, #000 55%, #000 63%, transparent 69%);
+  mask-image: radial-gradient(circle, transparent 50%, #000 55%, #000 63%, transparent 69%); }
+.orb { position: absolute; border-radius: 50%; background: radial-gradient(circle, rgba(255, 244, 210, 0.95) 0%, rgba(255, 205, 130, 0.6) 30%, rgba(255, 170, 80, 0.18) 55%, rgba(255, 170, 80, 0) 70%); }
+.calc { width: 420px; height: 76px; line-height: 72px; padding: 0 30px; font-size: 32px; font-weight: 700; white-space: nowrap; }
+.calc b { float: right; color: var(--gold-hi); }
+.aarm { position: absolute; height: 20px; border-radius: 10px; background: var(--gold); box-shadow: 0 0 18px rgba(232, 194, 124, 0.6); transform-origin: 100% 50%; }
+.spark-glow { position: absolute; border-radius: 50%; background: radial-gradient(circle, #fff 0%, rgba(255, 236, 180, 0.8) 25%, rgba(255, 200, 120, 0) 70%); }
+.sprout { color: #b8e08a; filter: drop-shadow(0 0 12px rgba(184, 224, 138, 0.6)); }
+.ring-gold { position: absolute; width: 220px; height: 220px; border-radius: 50%; border: 4px solid var(--gold); box-shadow: 0 0 24px rgba(232, 194, 124, 0.45), inset 0 0 24px rgba(232, 194, 124, 0.25); }
+.rain { position: absolute; overflow: hidden;
+  -webkit-mask-image: linear-gradient(180deg, transparent, #000 20%, #000 80%, transparent);
+  mask-image: linear-gradient(180deg, transparent, #000 20%, #000 80%, transparent); }
+.rain span { position: absolute; width: 1ch; font-family: "DejaVu Sans Mono", monospace; font-size: 24px; line-height: 1.15; color: rgba(226, 189, 120, 0.7); word-break: break-all; }
+
+/* 场景 5 */
+.globe { position: absolute; overflow: visible; filter: drop-shadow(0 0 14px rgba(226, 189, 120, 0.35)); }
+.trig { position: absolute; width: 36px; height: 36px; border-radius: 50%; border: 6px solid #ec6a50; box-shadow: 0 0 24px rgba(236, 106, 80, 0.8); }
+.mirror { position: absolute; overflow: hidden; border-radius: 260px 260px 18px 18px; border: 6px solid #c9b48a;
+  background: linear-gradient(160deg, rgba(200, 210, 230, 0.16), rgba(30, 34, 48, 0.6) 45%, rgba(200, 210, 230, 0.12));
+  box-shadow: 0 0 60px rgba(226, 189, 120, 0.25), inset 0 0 60px rgba(200, 210, 230, 0.15); }
+.sheen { position: absolute; top: -20%; left: -60%; width: 40%; height: 140%; background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.18), transparent); transform: rotate(20deg); }
+.end-q { position: absolute; left: 0; right: 0; text-align: center; font-size: 100px; font-weight: 900; letter-spacing: 8px; color: var(--cream); }
+.end-q.gold { color: var(--gold-hi); }
+.end-q .ch { font-style: normal; }
+.tc-sub { text-align: center; }
+/* ========== Personal Agent 专用组件（配色、字体、基础组件沿用 style.css / base2.css） ========== */
+#night { position: absolute; inset: 0; opacity: 0; background: radial-gradient(ellipse at 50% 40%, rgba(30, 50, 110, 0.35), rgba(5, 10, 30, 0.7)); }
+.code-line.red { color: #ec6a50; }
+
+/* Agent 形象：金色小人 + 头顶光环 */
+.pawn.agent .p-halo { left: 50px; top: -36px; width: 120px; height: 30px; border-radius: 50%; background: none; border: 5px solid var(--gold-hi); box-shadow: 0 0 18px rgba(246, 220, 164, 0.8); }
+.pawn.sm.agent .p-halo { left: 22px; top: -18px; width: 56px; height: 16px; border-width: 3px; }
+.pawn.fused > i { background: linear-gradient(90deg, #f4ead6 50%, #e8c27c 50%); box-shadow: 0 0 60px rgba(255, 220, 160, 0.45); }
+.pawn.fused .p-halo { background: none; border: 5px solid var(--gold-hi); left: 50px; top: -36px; width: 120px; height: 30px; border-radius: 50%; }
+
+/* 镜 1 */
+.screen { position: absolute; }
+.scr-txt { position: absolute; left: 0; right: 0; text-align: center; font-family: "DejaVu Sans Mono", monospace; font-size: 26px; color: var(--cream); }
+.pbar { position: absolute; left: 30px; width: 280px; height: 16px; border: 2px solid var(--gold); border-radius: 8px; overflow: hidden; }
+.pbar i { position: absolute; inset: 0; background: linear-gradient(90deg, #a8783c, var(--gold-hi)); transform-origin: 0 50%; transform: scaleX(0); }
+.scr-pct { position: absolute; left: 324px; font-size: 30px; font-weight: 900; color: var(--gold-hi); }
+.pricetag { position: absolute; display: flex; align-items: center; gap: 14px; padding: 14px 28px; font-size: 36px; font-weight: 700; white-space: nowrap; }
+.pricetag .ico { position: relative; width: 44px; height: 44px; }
+.pricetag b { color: var(--gold-hi); margin-left: 4px; }
+.pricetag b.red { color: #ec6a50; }
+.pricetag.small { font-size: 30px; padding: 10px 22px; }
+.sum { position: absolute; font-size: 76px; font-weight: 900; color: #ec6a50; text-shadow: 0 0 20px rgba(236, 106, 80, 0.4); white-space: nowrap; }
+
+/* 镜 2 */
+.bigq { position: absolute; width: 200px; height: 300px; line-height: 300px; text-align: center; font-size: 280px; font-weight: 900; font-style: italic; color: var(--gold-hi); text-shadow: 0 0 40px rgba(246, 220, 164, 0.5); }
+.dm { position: absolute; left: 0; white-space: nowrap; font-size: 34px; font-weight: 700; color: rgba(243, 234, 216, 0.45); }
+.dm:nth-child(3n) { color: rgba(246, 220, 164, 0.6); }
+.name { padding: 10px 30px; font-size: 42px; font-weight: 900; color: var(--gold-hi); white-space: nowrap; }
+.pa-title { font-size: 130px; letter-spacing: 10px; }
+
+/* 镜 3 */
+.panel2 { width: 620px; height: 520px; }
+.p2-title { position: absolute; left: 0; right: 0; top: 22px; text-align: center; font-size: 40px; font-weight: 900; }
+.bub { position: absolute; padding: 12px 22px; border-radius: 18px; font-size: 26px; white-space: nowrap; }
+.bub.q { background: rgba(226, 189, 120, 0.16); border: 1px solid rgba(226, 189, 120, 0.6); color: var(--cream); }
+.bub.a { background: rgba(140, 145, 155, 0.18); border: 1px solid rgba(160, 165, 175, 0.5); color: var(--dim); }
+.bub.big { font-size: 34px; padding: 16px 28px; }
+.vsplit { position: absolute; width: 3px; background: linear-gradient(180deg, transparent, var(--gold-hi), transparent); box-shadow: 0 0 16px rgba(246, 220, 164, 0.8); }
+
+/* 镜 4 */
+.app { position: absolute; width: 110px; height: 110px; border: 2px solid rgba(226, 189, 120, 0.75); border-radius: 26px; background: var(--panel); box-shadow: 0 0 20px rgba(226, 189, 120, 0.15); }
+.app .ico { position: absolute; left: 23px; top: 23px; width: 64px; height: 64px; }
+.app b { position: absolute; right: -14px; top: -14px; min-width: 42px; height: 42px; line-height: 42px; padding: 0 8px; border-radius: 21px; background: #d9583f; color: #fff; font-size: 22px; text-align: center; font-family: "Noto Serif Latin", serif; }
+.lei { position: absolute; font-size: 60px; font-weight: 900; color: rgba(160, 165, 175, 0.9); }
+
+/* 镜 5 */
+.card3 { position: absolute; top: 190px; width: 480px; height: 560px; }
+.c3-name { position: absolute; left: 0; right: 0; top: 30px; text-align: center; font-size: 46px; font-weight: 900; color: var(--gold-hi); font-family: "Noto Serif Latin", "Noto Serif SC", serif; }
+.c3-tag { position: absolute; left: 0; right: 0; bottom: 46px; text-align: center; font-size: 32px; }
+.c3-tag b { color: var(--gold-hi); }
+.mini-chat { width: 320px; height: 200px; }
+#b-others .chip { top: 784px; }
+.chip.mini { font-size: 26px; padding: 6px 20px; color: var(--dim); }
+
+/* 镜 7 */
+.hsplit { position: absolute; height: 2px; background: linear-gradient(90deg, transparent, rgba(226, 189, 120, 0.8), transparent); }
+.term { width: 440px; height: 150px; }
+.term .code-line { left: 24px; font-size: 24px; }
+.cost { position: absolute; font-size: 32px; font-weight: 700; white-space: nowrap; }
+.voice { position: absolute; padding: 14px 26px; font-size: 32px; font-weight: 700; white-space: nowrap; }
+.voice.big { width: 680px; padding: 26px 32px; font-size: 38px; line-height: 1.55; white-space: normal; }
+
+/* 镜 8-9 */
+.sg { position: absolute; width: 130px; height: 176px; }
+.sg .ico { position: absolute; left: 0; top: 0; width: 130px; height: 130px; }
+.sg b { position: absolute; left: -20px; right: -20px; top: 136px; text-align: center; font-size: 28px; color: var(--cream); }
+.slot4 { width: 270px; }
+.pulse { position: absolute; width: 18px; height: 18px; border-radius: 50%; background: var(--gold-hi); box-shadow: 0 0 14px rgba(246, 220, 164, 0.9); }
+.arm2 { position: absolute; height: 14px; border-radius: 7px; background: var(--gold); box-shadow: 0 0 16px rgba(232, 194, 124, 0.6); transform-origin: 100% 50%; }
+.arm2.r { transform-origin: 0 50%; }
+.ripple { position: absolute; width: 60px; height: 60px; border-radius: 50%; border: 3px solid var(--gold-hi); }
+.memb { position: absolute; top: 284px; width: 32px; height: 32px; border-radius: 50%; background: radial-gradient(circle, #fff1cf, #e8c27c 60%, rgba(232, 194, 124, 0)); box-shadow: 0 0 14px rgba(246, 220, 164, 0.8); }
+
+/* 镜 10 */
+.ticket { width: 560px; height: 230px; padding: 30px 34px; }
+.tk-row { display: flex; align-items: center; gap: 14px; font-size: 38px; margin-bottom: 18px; }
+.tk-row .ico { position: relative; width: 50px; height: 50px; }
+.tk-row b { color: var(--gold-hi); }
+.tk-ok { position: absolute; right: 30px; bottom: 26px; padding: 4px 16px; border: 3px solid #9fd38a; border-radius: 8px; color: #9fd38a; font-size: 32px; font-weight: 900; transform: rotate(-6deg); }
+.step { position: absolute; top: 600px; width: 190px; height: 130px; }
+.step .ico { position: absolute; left: 65px; top: 16px; width: 60px; height: 60px; }
+.step b { position: absolute; left: 0; right: 0; bottom: 14px; text-align: center; font-size: 28px; }
+.flow-ar { position: absolute; top: 663px; width: 46px; height: 4px; background: var(--gold); }
+.flow-ar::after { content: ""; position: absolute; right: -4px; top: -8px; border: 10px solid transparent; border-left-color: var(--gold); border-right: none; }
+
+/* 镜 11 */
+.vig { position: absolute; top: 400px; width: 280px; height: 300px; }
+.win { position: absolute; width: 70px; height: 46px; border: 2px solid var(--gold); border-radius: 4px; background: rgba(20, 18, 14, 0.92); }
+.spinner { position: absolute; width: 50px; height: 50px; border-radius: 50%; border: 5px solid rgba(226, 189, 120, 0.25); border-top-color: var(--gold-hi); }
+.report { width: 360px; padding: 18px 22px; font-size: 26px; line-height: 1.5; white-space: nowrap; }
+.report .chk i { font-style: normal; color: #9fd38a; margin-right: 14px; font-size: 32px; font-weight: 900; }
+
+/* 镜 13 */
+.sign { position: absolute; width: 320px; height: 78px; line-height: 78px; text-align: center; font-size: 34px; background: rgba(20, 18, 14, 0.88); }
+.sign.l { clip-path: polygon(12% 0, 100% 0, 100% 100%, 12% 100%, 0 50%); color: var(--dim); box-shadow: inset 0 0 0 2px rgba(160, 165, 175, 0.6); }
+.sign.r { clip-path: polygon(0 0, 88% 0, 100% 50%, 88% 100%, 0 100%); color: var(--gold-hi); box-shadow: inset 0 0 0 2px rgba(226, 189, 120, 0.9); }
+.dimlayer { position: absolute; inset: 0; background: #000; }
+
+/* 大号流程卡：主流程/步骤类镜头优先用它，保证主体够大 */
+.step.lg { width: 280px; height: 190px; }
+.step.lg .ico { left: 95px; top: 22px; width: 90px; height: 90px; }
+.step.lg b { bottom: 20px; font-size: 38px; }

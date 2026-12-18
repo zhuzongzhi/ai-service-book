@@ -1,0 +1,24 @@
+{
+  "csv": "data/ch01-journey-storyboard.csv",
+  "output": "ch01-journey",
+  "bgm": "assets/audio/bgm.mp3",
+  "bgmGain": 1.0,
+  "split": "v3",
+  "maxLine": 24,
+  "pacing": "auto",
+  "minCue": 2.2,
+  "tailHold": 1.0,
+  "sectionPad": 1.8,
+  "scenes": [[0, 1], [2, 3], [4, 5], [6, 7]],
+  "hold": { "7": 2.0 },
+  "gapBefore": { "1": 0.35 },
+  "hideSubs": [7],
+  "highlights": [
+    ["链路", "g"],
+    ["网关", "g"],
+    ["推理集群", "g"],
+    ["流式", "g"],
+    ["非确定", "g"],
+    ["上下文窗口", "g"]
+  ]
+}

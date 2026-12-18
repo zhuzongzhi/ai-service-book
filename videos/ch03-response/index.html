@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1920, height=1080" />
+    <script src="assets/gsap.min.js"></script>
+    <link rel="stylesheet" href="assets/style.css" />
+    <link rel="stylesheet" href="assets/components.css" />
+  </head>
+  <body>
+    <!-- data-duration 与各 section 的 data-start/data-duration 由 build-subtitles.mjs 自动改写 -->
+    <div id="root" data-composition-id="main" data-start="0" data-duration="34.38" data-width="1920" data-height="1080">
+      <div id="bg"></div>
+      <div id="bokeh"></div>
+      <div id="stars"></div>
+      <div id="tint"></div>
+      <div id="warm"></div>
+      <div id="floor" class="floor"></div>
+
+      <!-- 段落 1：标题卡 → 三图标链路 -->
+      <section id="s1" class="clip scene" data-start="0.00" data-duration="9.36" data-track-index="0">
+        <div id="s1-rays" class="rays"></div>
+        <div id="s1-pt" class="particles" style="left: 560px; top: 200px" data-n="80" data-w="800" data-h="260"></div>
+        <div id="s1-title" class="tc-main" style="top: 230px; font-size: 132px; letter-spacing: 18px">响应报文</div>
+        <div id="s1-line" class="tc-line" style="top: 420px"></div>
+        <div id="s1-l1" class="lab" style="left: 480px; top: 475px">选项</div>
+        <div id="s1-l2" class="lab" style="left: 810px; top: 475px">结束原因</div>
+        <div id="s1-l3" class="lab" style="left: 1140px; top: 475px">用量</div>
+        <div id="s1-i1" class="ico" data-icon="chat" style="left: 370px; top: 530px; width: 220px; height: 220px"></div>
+        <div id="s1-i2" class="ico" data-icon="tag" style="left: 850px; top: 530px; width: 220px; height: 220px"></div>
+        <div id="s1-i3" class="ico" data-icon="bank" style="left: 1330px; top: 530px; width: 220px; height: 220px"></div>
+        <div id="s1-ar1" class="flow-ar" style="left: 650px; top: 638px; width: 150px"></div>
+        <div id="s1-ar2" class="flow-ar" style="left: 1130px; top: 638px; width: 150px"></div>
+      </section>
+
+      <!-- 段落 2：选项 / 结束原因 / 用量 三列面板 -->
+      <section id="s2" class="clip scene" data-start="6.41" data-duration="10.09" data-track-index="0">
+        <div id="s2-sl1" class="frame slot" style="left: 360px">① 选项</div>
+        <div id="s2-sl2" class="frame slot" style="left: 660px">② 结束原因</div>
+        <div id="s2-sl3" class="frame slot" style="left: 960px">③ 用量</div>
+        <div id="s2-panel" class="frame" style="left: 210px; top: 220px; width: 1500px; height: 520px">
+          <div id="s2-i2" class="ico" data-icon="tag" style="left: 675px; top: 55px; width: 190px; height: 190px"></div>
+          <div id="s2-c2" class="frame chip gold" style="left: 686px; top: 285px">结束原因</div>
+          <div id="s2-n3" class="chip mini" style="left: 696px; top: 362px">自然结束</div>
+          <div id="s2-n4" class="chip mini" style="left: 710px; top: 414px">被截断</div>
+          <div id="s2-i3" class="ico" data-icon="bank" style="left: 1155px; top: 55px; width: 190px; height: 190px"></div>
+          <div id="s2-c3" class="frame chip gold" style="left: 1196px; top: 285px">用量</div>
+          <div id="s2-n5" class="chip mini" style="left: 1224px; top: 362px">输入</div>
+          <div id="s2-n6" class="chip mini" style="left: 1224px; top: 414px">输出</div>
+          <div id="s2-c1" class="frame chip gold" style="left: 236px; top: 285px">选项</div>
+          <div id="s2-n1" class="chip mini" style="left: 216px; top: 362px">候选回答</div>
+          <div id="s2-n2" class="chip mini" style="left: 216px; top: 414px">一条回答</div>
+        </div>
+        <div id="s2-i1" class="ico" data-icon="chat" style="left: 405px; top: 275px; width: 190px; height: 190px"></div>
+      </section>
+
+      <!-- 段落 3：流式回信控制台 -->
+      <section id="s3" class="clip scene" data-start="13.55" data-duration="11.53" data-track-index="0">
+        <div id="s3-panel" class="frame chart" style="left: 240px; top: 190px; width: 1440px; height: 570px">
+          <div class="ch-title">流式回信 · 小块陆续到达</div>
+          <div id="s3-code" class="frame" style="left: 360px; top: 110px; width: 300px; height: 360px">
+            <div id="s3-num" style="position: absolute; left: 0; right: 0; top: 60px; text-align: center; font-size: 120px; font-weight: 900; color: #f6dca4; letter-spacing: 4px">200</div>
+            <div id="s3-conn" class="frame chip gold" style="left: 81px; top: 250px">已连接</div>
+          </div>
+          <div id="s3-stream" class="frame" style="left: 720px; top: 100px; width: 660px; height: 390px">
+            <div id="s3-cap" class="chip mini" style="left: 34px; top: 18px">流式返回</div>
+            <div id="s3-k1" class="frame chip gold" style="left: 40px; top: 80px">你</div>
+            <div id="s3-k2" class="frame chip gold" style="left: 190px; top: 80px">好</div>
+            <div id="s3-k3" class="frame chip gold" style="left: 340px; top: 80px">呀</div>
+            <div id="s3-k4" class="frame chip gold" style="left: 490px; top: 80px">！</div>
+            <div id="s3-end" class="frame chip gold" style="left: 40px; top: 210px">结束原因：自然结束</div>
+            <div id="s3-warn" class="frame chip red" style="left: 360px; top: 210px">两百 ≠ 说完</div>
+          </div>
+        </div>
+        <div id="s3-glow" class="halo" style="left: 260px; top: 300px; width: 320px; height: 320px"></div>
+        <div id="s3-icon" class="ico" data-icon="chat" style="left: 310px; top: 350px; width: 220px; height: 220px"></div>
+      </section>
+
+      <!-- 段落 4：三张卡片 → 逐字大字 -->
+      <section id="s4" class="clip scene" data-start="22.13" data-duration="12.25" data-track-index="0">
+        <div id="s4-c1" class="frame card3" style="left: 150px; top: 235px; height: 500px">
+          <div class="c3-name">选项</div>
+          <div class="ico" data-icon="doc" style="left: 145px; top: 120px; width: 190px; height: 190px"></div>
+          <div class="c3-tag">候选<b>回答</b></div>
+        </div>
+        <div id="s4-c2" class="frame card3" style="left: 720px; top: 235px; height: 500px">
+          <div class="c3-name">用量</div>
+          <div class="ico" data-icon="bank" style="left: 145px; top: 120px; width: 190px; height: 190px"></div>
+          <div class="c3-tag">输入<b>输出</b></div>
+        </div>
+        <div id="s4-c3" class="frame card3" style="left: 1290px; top: 235px; height: 500px">
+          <div class="c3-name">结束原因</div>
+          <div class="ico" data-icon="tag" style="left: 145px; top: 120px; width: 190px; height: 190px"></div>
+          <div class="c3-tag">读到<b>结束</b></div>
+        </div>
+        <div id="s4-dim" class="dimlayer" style="background: rgba(4, 5, 8, 0.9)"></div>
+        <div id="s4-icon" class="ico" data-icon="chat" style="left: 905px; top: 105px; width: 110px; height: 110px"></div>
+        <div id="s4-q" class="end-q typer" style="top: 430px">看到结束才算真完</div>
+      </section>
+
+      <div id="vignette"></div>
+      <div id="subs">
+      <!-- SUBS:BEGIN -->
+      <div id="sub-0" class="clip sub" data-start="0.6" data-duration="3.30" data-track-index="9"><span>响应报文也是一封回信</span></div>
+      <div id="sub-1" class="clip sub" data-start="4.5" data-duration="3.06" data-track-index="9"><span>里面装着回答和<em class="g">用量</em></span></div>
+      <div id="sub-2" class="clip sub" data-start="8.81" data-duration="3.06" data-track-index="9"><span><em class="g">选项</em>里装着一条回答</span></div>
+      <div id="sub-3" class="clip sub" data-start="12.12" data-duration="2.58" data-track-index="9"><span><em class="g">结束原因</em>别忽略</span></div>
+      <div id="sub-4" class="clip sub" data-start="15.95" data-duration="3.54" data-track-index="9"><span><em class="g">流式</em>是一串小块陆续回来</span></div>
+      <div id="sub-5" class="clip sub" data-start="19.74" data-duration="3.54" data-track-index="9"><span>返回<em class="g">两百</em>不等于已经说完</span></div>
+      <div id="sub-6" class="clip sub" data-start="24.53" data-duration="3.78" data-track-index="9"><span><em class="g">选项</em>、<em class="g">用量</em>、<em class="g">结束原因</em>三样</span></div>
+      <div id="sub-7" class="clip sub hidden" data-start="28.56" data-duration="4.82" data-track-index="9"><span>看到结束才算真完</span></div>
+      <!-- SUBS:END -->
+      </div>
+      <div id="blackout"></div>
+    </div>
+
+    <script src="assets/schedule.js"></script>
+    <script src="assets/figures.js"></script>
+    <script src="assets/timeline.js"></script>
+    <script>
+      window.__timelines = window.__timelines || {};
+      window.__timelines["main"] = window.__mainTimeline;
+      window.__mainTimeline.seek(0);
+    </script>
+  </body>
+</html>

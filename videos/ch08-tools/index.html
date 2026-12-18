@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1920, height=1080" />
+    <script src="assets/gsap.min.js"></script>
+    <link rel="stylesheet" href="assets/style.css" />
+    <link rel="stylesheet" href="assets/components.css" />
+  </head>
+  <body>
+    <!-- data-duration 与各 section 的 data-start/data-duration 由 build-subtitles.mjs 自动改写 -->
+    <div id="root" data-composition-id="main" data-start="0" data-duration="33.18" data-width="1920" data-height="1080">
+      <div id="bg"></div>
+      <div id="bokeh"></div>
+      <div id="stars"></div>
+      <div id="tint"></div>
+      <div id="warm"></div>
+      <div id="floor" class="floor"></div>
+
+      <!-- 段落 1：标题卡 → 三图标链路 -->
+      <section id="s1" class="clip scene" data-start="0.00" data-duration="8.64" data-track-index="0">
+        <div id="s1-rays" class="rays"></div>
+        <div id="s1-pt" class="particles" style="left: 560px; top: 200px" data-n="80" data-w="800" data-h="260"></div>
+        <div id="s1-title" class="tc-main" style="top: 230px; font-size: 132px; letter-spacing: 18px">工具调用</div>
+        <div id="s1-line" class="tc-line" style="top: 420px"></div>
+        <div id="s1-l1" class="lab" style="left: 480px; top: 475px">思考</div>
+        <div id="s1-l2" class="lab" style="left: 810px; top: 475px">工具</div>
+        <div id="s1-l3" class="lab" style="left: 1140px; top: 475px">协作</div>
+        <div id="s1-i1" class="ico" data-icon="robot" style="left: 370px; top: 530px; width: 220px; height: 220px"></div>
+        <div id="s1-i2" class="ico" data-icon="gear" style="left: 850px; top: 530px; width: 220px; height: 220px"></div>
+        <div id="s1-i3" class="ico" data-icon="server" style="left: 1330px; top: 530px; width: 220px; height: 220px"></div>
+        <div id="s1-ar1" class="flow-ar" style="left: 650px; top: 638px; width: 150px"></div>
+        <div id="s1-ar2" class="flow-ar" style="left: 1130px; top: 638px; width: 150px"></div>
+      </section>
+
+      <!-- 段落 2：工具调用流程面板 -->
+      <section id="s2" class="clip scene" data-start="5.69" data-duration="10.09" data-track-index="0">
+        <div id="s2-sl1" class="frame slot" style="left: 360px">① 递纸条</div>
+        <div id="s2-sl2" class="frame slot" style="left: 660px">② 跑腿执行</div>
+        <div id="s2-sl3" class="frame slot" style="left: 960px">③ 回传上下文</div>
+        <div id="s2-panel" class="frame" style="left: 210px; top: 220px; width: 1500px; height: 520px">
+          <div id="s2-user" class="ico" data-icon="robot" style="left: 50px; top: 150px; width: 150px; height: 150px"></div>
+          <div id="s2-c0" class="frame chip gold" style="left: 71px; top: 345px">模型</div>
+          <div id="s2-ar1" class="flow-ar" style="left: 210px; top: 223px; width: 70px"></div>
+          <div id="s2-note" class="ico" data-icon="paper" style="left: 310px; top: 130px; width: 190px; height: 190px"></div>
+          <div id="s2-c1" class="frame chip gold" style="left: 291px; top: 345px">工具名和参数</div>
+          <div id="s2-ar2" class="flow-ar" style="left: 530px; top: 223px; width: 70px"></div>
+          <div id="s2-run" class="ico" data-icon="runner" style="left: 650px; top: 125px; width: 200px; height: 200px"></div>
+          <div id="s2-c2" class="frame chip gold" style="left: 666px; top: 345px">跑腿小哥</div>
+          <div id="s2-ar3" class="flow-ar" style="left: 870px; top: 223px; width: 70px"></div>
+          <div id="s2-res" class="ico" data-icon="doc" style="left: 1000px; top: 135px; width: 180px; height: 180px"></div>
+          <div id="s2-c3" class="frame chip gold" style="left: 1006px; top: 345px">执行结果</div>
+          <div id="s2-ar4" class="flow-ar" style="left: 1200px; top: 223px; width: 70px"></div>
+          <div id="s2-c4" class="frame chip gold" style="left: 1271px; top: 345px">回到上下文</div>
+        </div>
+        <div id="s2-model" class="ico" data-icon="robot" style="left: 1500px; top: 355px; width: 160px; height: 160px"></div>
+      </section>
+
+      <!-- 段落 3：调用循环控制台 -->
+      <section id="s3" class="clip scene" data-start="12.83" data-duration="11.29" data-track-index="0">
+        <div id="s3-panel" class="frame chart" style="left: 240px; top: 190px; width: 1440px; height: 570px">
+          <div class="ch-title">调用循环 · 一圈一圈直到办完</div>
+          <div id="s3-a1" class="frame chip gold" style="left: 420px; top: 130px; font-size: 40px">思考</div>
+          <div id="s3-ar1" class="flow-ar" style="left: 570px; top: 162px; width: 60px"></div>
+          <div id="s3-a2" class="frame chip gold" style="left: 660px; top: 130px; font-size: 40px">调用工具</div>
+          <div id="s3-ar2" class="flow-ar" style="left: 890px; top: 162px; width: 60px"></div>
+          <div id="s3-a3" class="frame chip gold" style="left: 980px; top: 130px; font-size: 40px">观察结果</div>
+          <svg id="s3-ret" style="position: absolute; left: 0; top: 0; width: 1440px; height: 570px" viewBox="0 0 1440 570">
+            <path d="M 1084 204 C 1084 330, 484 330, 484 204" stroke="rgba(226,189,120,0.55)" stroke-width="5" fill="none" stroke-dasharray="12 10"/>
+            <path d="M 484 200 l -10 15 l 20 0 z" fill="rgba(226,189,120,0.75)"/>
+          </svg>
+          <div id="s3-loop" class="chip mini" style="left: 710px; top: 345px">结果回传</div>
+          <div id="s3-done" class="frame chip gold" style="left: 415px; top: 420px">办完了</div>
+          <div id="s3-budget" class="frame chip red" style="left: 1000px; top: 420px">预算上限</div>
+          <div id="s3-dot" class="dot" style="left: 520px; top: 152px; width: 22px; height: 22px"></div>
+        </div>
+        <div id="s3-glow" class="halo" style="left: 260px; top: 300px; width: 320px; height: 320px"></div>
+        <div id="s3-icon" class="ico" data-icon="robot" style="left: 310px; top: 350px; width: 220px; height: 220px"></div>
+      </section>
+
+      <!-- 段落 4：三张卡片 → 逐字大字 -->
+      <section id="s4" class="clip scene" data-start="21.17" data-duration="12.01" data-track-index="0">
+        <div id="s4-c1" class="frame card3" style="left: 150px; top: 235px; height: 500px">
+          <div class="c3-name">思考</div>
+          <div class="ico" data-icon="robot" style="left: 145px; top: 120px; width: 190px; height: 190px"></div>
+          <div class="c3-tag">先<b>想清楚</b></div>
+        </div>
+        <div id="s4-c2" class="frame card3" style="left: 720px; top: 235px; height: 500px">
+          <div class="c3-name">工具</div>
+          <div class="ico" data-icon="gear" style="left: 145px; top: 120px; width: 190px; height: 190px"></div>
+          <div class="c3-tag">跑腿<b>干活</b></div>
+        </div>
+        <div id="s4-c3" class="frame card3" style="left: 1290px; top: 235px; height: 500px">
+          <div class="c3-name">统一接口</div>
+          <div class="ico" data-icon="server" style="left: 145px; top: 120px; width: 190px; height: 190px"></div>
+          <div class="c3-tag">一个<b>接口</b></div>
+        </div>
+        <div id="s4-dim" class="dimlayer" style="background: rgba(4, 5, 8, 0.9)"></div>
+        <div id="s4-icon" class="ico" data-icon="robot" style="left: 905px; top: 105px; width: 110px; height: 110px"></div>
+        <div id="s4-q" class="end-q typer" style="top: 430px">别让它无限转下去</div>
+      </section>
+
+      <div id="vignette"></div>
+      <div id="subs">
+      <!-- SUBS:BEGIN -->
+      <div id="sub-0" class="clip sub" data-start="0.6" data-duration="3.06" data-track-index="9"><span>模型只会说不会动手</span></div>
+      <div id="sub-1" class="clip sub" data-start="4.26" data-duration="2.58" data-track-index="9"><span>得有人替它跑腿</span></div>
+      <div id="sub-2" class="clip sub" data-start="8.09" data-duration="3.06" data-track-index="9"><span><em class="g">工具</em>调用就是递<em class="g">纸条</em></span></div>
+      <div id="sub-3" class="clip sub" data-start="11.4" data-duration="2.58" data-track-index="9"><span>跑腿小哥去执行</span></div>
+      <div id="sub-4" class="clip sub" data-start="15.23" data-duration="3.54" data-track-index="9"><span>结果回到<em class="g">上下文</em>里接着想</span></div>
+      <div id="sub-5" class="clip sub" data-start="19.02" data-duration="3.30" data-track-index="9"><span>一圈圈<em class="g">循环</em>直到办完事</span></div>
+      <div id="sub-6" class="clip sub" data-start="23.57" data-duration="3.54" data-track-index="9"><span>思考、调用、观察三步转</span></div>
+      <div id="sub-7" class="clip sub hidden" data-start="27.36" data-duration="4.82" data-track-index="9"><span>别让它无限转下去</span></div>
+      <!-- SUBS:END -->
+      </div>
+      <div id="blackout"></div>
+    </div>
+
+    <script src="assets/schedule.js"></script>
+    <script src="assets/figures.js"></script>
+    <script src="assets/timeline.js"></script>
+    <script>
+      window.__timelines = window.__timelines || {};
+      window.__timelines["main"] = window.__mainTimeline;
+      window.__mainTimeline.seek(0);
+    </script>
+  </body>
+</html>

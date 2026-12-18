@@ -1,0 +1,17 @@
+{
+  "csv": "data/ch05-gateway-storyboard.csv",
+  "output": "ch05-gateway",
+  "bgm": "assets/audio/bgm.mp3",
+  "bgmGain": 1.0,
+  "split": "v3",
+  "maxLine": 24,
+  "pacing": "auto",
+  "minCue": 2.2,
+  "tailHold": 1.0,
+  "sectionPad": 1.8,
+  "scenes": [[0, 1], [2, 3], [4, 5], [6, 7]],
+  "hold": { "7": 2.0 },
+  "gapBefore": { "1": 0.35 },
+  "hideSubs": [7],
+  "highlights": [["网关", "g"], ["令牌", "g"], ["租户", "g"], ["权限", "g"], ["鉴权", "g"], ["路由", "g"], ["计费", "g"]]
+}

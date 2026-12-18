@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1920, height=1080" />
+    <script src="assets/gsap.min.js"></script>
+    <link rel="stylesheet" href="assets/style.css" />
+    <link rel="stylesheet" href="assets/components.css" />
+  </head>
+  <body>
+    <!-- data-duration 与各 section 的 data-start/data-duration 由 build-subtitles.mjs 自动改写 -->
+    <div id="root" data-composition-id="main" data-start="0" data-duration="33.66" data-width="1920" data-height="1080">
+      <div id="bg"></div>
+      <div id="bokeh"></div>
+      <div id="stars"></div>
+      <div id="tint"></div>
+      <div id="warm"></div>
+      <div id="floor" class="floor"></div>
+
+      <!-- 段落 1：标题卡 → 三图标链路 -->
+      <section id="s1" class="clip scene" data-start="0.00" data-duration="9.12" data-track-index="0">
+        <div id="s1-rays" class="rays"></div>
+        <div id="s1-pt" class="particles" style="left: 560px; top: 200px" data-n="80" data-w="800" data-h="260"></div>
+        <div id="s1-title" class="tc-main" style="top: 230px; font-size: 132px; letter-spacing: 18px">检索增强</div>
+        <div id="s1-line" class="tc-line" style="top: 420px"></div>
+        <div id="s1-l1" class="lab" style="left: 480px; top: 475px">备书</div>
+        <div id="s1-l2" class="lab" style="left: 810px; top: 475px">切块</div>
+        <div id="s1-l3" class="lab" style="left: 1140px; top: 475px">向量</div>
+        <div id="s1-i1" class="ico" data-icon="doc" style="left: 370px; top: 530px; width: 220px; height: 220px"></div>
+        <div id="s1-i2" class="ico" data-icon="scissors" style="left: 850px; top: 530px; width: 220px; height: 220px"></div>
+        <div id="s1-i3" class="ico" data-icon="chip" style="left: 1330px; top: 530px; width: 220px; height: 220px"></div>
+        <div id="s1-ar1" class="flow-ar" style="left: 650px; top: 638px; width: 150px"></div>
+        <div id="s1-ar2" class="flow-ar" style="left: 1130px; top: 638px; width: 150px"></div>
+      </section>
+
+      <!-- 段落 2：资料入库 流程面板 -->
+      <section id="s2" class="clip scene" data-start="6.17" data-duration="10.09" data-track-index="0">
+        <div id="s2-sl1" class="frame slot" style="left: 360px">① 文档</div>
+        <div id="s2-sl2" class="frame slot" style="left: 660px">② 切块</div>
+        <div id="s2-sl3" class="frame slot" style="left: 960px">③ 向量库</div>
+        <div id="s2-panel" class="frame" style="left: 210px; top: 220px; width: 1500px; height: 520px">
+          <div id="s2-doc" class="ico" data-icon="doc" style="left: 90px; top: 140px; width: 160px; height: 160px"></div>
+          <div id="s2-c0" class="frame chip gold" style="left: 116px; top: 350px">文档</div>
+          <div id="s2-ar1" class="flow-ar" style="left: 270px; top: 228px; width: 80px"></div>
+          <div id="s2-cut" class="ico" data-icon="scissors" style="left: 380px; top: 120px; width: 200px; height: 200px"></div>
+          <div id="s2-c1" class="frame chip gold" style="left: 396px; top: 350px">解析切块</div>
+          <div id="s2-ar2" class="flow-ar" style="left: 610px; top: 228px; width: 80px"></div>
+          <div id="s2-vec" class="ico" data-icon="chip" style="left: 720px; top: 125px; width: 190px; height: 190px"></div>
+          <div id="s2-c2" class="frame chip gold" style="left: 731px; top: 350px">变成向量</div>
+          <div id="s2-ar3" class="flow-ar" style="left: 940px; top: 228px; width: 80px"></div>
+          <div id="s2-libcap" class="frame chip gold" style="left: 1066px; top: 350px">向量库</div>
+        </div>
+        <div id="s2-lib" class="ico" data-icon="server" style="left: 1260px; top: 360px; width: 170px; height: 170px"></div>
+      </section>
+
+      <!-- 段落 3：在线检索 控制台 -->
+      <section id="s3" class="clip scene" data-start="13.31" data-duration="11.29" data-track-index="0">
+        <div id="s3-panel" class="frame chart" style="left: 240px; top: 190px; width: 1440px; height: 570px">
+          <div class="ch-title">在线检索 · 先找再排</div>
+          <div id="s3-r1" class="frame chip gold" style="left: 420px; top: 95px">① 改写提问</div>
+          <div id="s3-r2" class="frame chip gold" style="left: 420px; top: 180px">② 过滤权限</div>
+          <div id="s3-k1" class="frame chip gold" style="left: 420px; top: 265px">关键词召回</div>
+          <div id="s3-ar" class="flow-ar" style="left: 626px; top: 293px; width: 40px"></div>
+          <div id="s3-k2" class="frame chip gold" style="left: 680px; top: 265px">向量召回</div>
+          <div id="s3-r4" class="frame chip gold" style="left: 420px; top: 355px">③ 重排取最相关</div>
+          <div id="s3-ar2" class="flow-ar" style="left: 710px; top: 383px; width: 62px"></div>
+          <div id="s3-ans" class="frame chip gold" style="left: 790px; top: 355px">交给模型回答</div>
+        </div>
+        <div id="s3-glow" class="halo" style="left: 260px; top: 300px; width: 320px; height: 320px"></div>
+        <div id="s3-icon" class="ico" data-icon="server" style="left: 310px; top: 350px; width: 220px; height: 220px"></div>
+      </section>
+
+      <!-- 段落 4：三张卡片 → 逐字大字 -->
+      <section id="s4" class="clip scene" data-start="21.65" data-duration="12.01" data-track-index="0">
+        <div id="s4-c1" class="frame card3" style="left: 150px; top: 235px; height: 500px">
+          <div class="c3-name">资料</div>
+          <div class="ico" data-icon="doc" style="left: 145px; top: 120px; width: 190px; height: 190px"></div>
+          <div class="c3-tag">先<b>备好书</b></div>
+        </div>
+        <div id="s4-c2" class="frame card3" style="left: 720px; top: 235px; height: 500px">
+          <div class="c3-name">向量</div>
+          <div class="ico" data-icon="chip" style="left: 145px; top: 120px; width: 190px; height: 190px"></div>
+          <div class="c3-tag">语义<b>来找</b></div>
+        </div>
+        <div id="s4-c3" class="frame card3" style="left: 1290px; top: 235px; height: 500px">
+          <div class="c3-name">重排</div>
+          <div class="ico" data-icon="graph" style="left: 145px; top: 120px; width: 190px; height: 190px"></div>
+          <div class="c3-tag">只留<b>最相关</b></div>
+        </div>
+        <div id="s4-dim" class="dimlayer" style="background: rgba(4, 5, 8, 0.9)"></div>
+        <div id="s4-icon" class="ico" data-icon="server" style="left: 905px; top: 105px; width: 110px; height: 110px"></div>
+        <div id="s4-q" class="end-q typer" style="top: 430px">让模型答得有依据</div>
+      </section>
+
+      <div id="vignette"></div>
+      <div id="subs">
+      <!-- SUBS:BEGIN -->
+      <div id="sub-0" class="clip sub" data-start="0.6" data-duration="3.06" data-track-index="9"><span>模型不知道公司的事</span></div>
+      <div id="sub-1" class="clip sub" data-start="4.26" data-duration="3.06" data-track-index="9"><span>先把它整理成<em class="g">资料库</em></span></div>
+      <div id="sub-2" class="clip sub" data-start="8.57" data-duration="3.06" data-track-index="9"><span>文档<em class="g">切块</em>再变成<em class="g">向量</em></span></div>
+      <div id="sub-3" class="clip sub" data-start="11.88" data-duration="2.58" data-track-index="9"><span>存进<em class="g">向量</em>库待查</span></div>
+      <div id="sub-4" class="clip sub" data-start="15.71" data-duration="3.54" data-track-index="9"><span>提问先改写成好<em class="g">检索</em>的词</span></div>
+      <div id="sub-5" class="clip sub" data-start="19.5" data-duration="3.30" data-track-index="9"><span><em class="g">召回</em>之后还要重新排序</span></div>
+      <div id="sub-6" class="clip sub" data-start="24.05" data-duration="3.54" data-track-index="9"><span>离线备书、在线<em class="g">检索</em><em class="g">重排</em></span></div>
+      <div id="sub-7" class="clip sub hidden" data-start="27.84" data-duration="4.82" data-track-index="9"><span>让模型答得有依据</span></div>
+      <!-- SUBS:END -->
+      </div>
+      <div id="blackout"></div>
+    </div>
+
+    <script src="assets/schedule.js"></script>
+    <script src="assets/figures.js"></script>
+    <script src="assets/timeline.js"></script>
+    <script>
+      window.__timelines = window.__timelines || {};
+      window.__timelines["main"] = window.__mainTimeline;
+      window.__mainTimeline.seek(0);
+    </script>
+  </body>
+</html>

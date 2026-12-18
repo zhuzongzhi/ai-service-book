@@ -1,0 +1,17 @@
+{
+  "csv": "data/ch11-observe-storyboard.csv",
+  "output": "ch11-observe",
+  "bgm": "assets/audio/bgm.mp3",
+  "bgmGain": 1.0,
+  "split": "v3",
+  "maxLine": 24,
+  "pacing": "auto",
+  "minCue": 2.2,
+  "tailHold": 1.0,
+  "sectionPad": 1.8,
+  "scenes": [[0, 1], [2, 3], [4, 5], [6, 7]],
+  "hold": { "7": 2.0 },
+  "gapBefore": { "1": 0.35 },
+  "hideSubs": [7],
+  "highlights": [["秒表", "g"], ["耗时", "g"], ["账本", "g"], ["容量", "g"], ["熔断", "g"], ["门禁", "g"]]
+}
