@@ -10,12 +10,7 @@
 
 ## 7.1 两个半场：离线备书 + 在线查书
 
-```mermaid
-flowchart LR
-    subgraph 离线["离线：备书"]
-        D["文档"] --> P["解析"] --> C["清洗切块"] --> E["Embedding"] --> V[("向量库")]
-    end
-```
+![离线备书：文档切块、Embedding 后存进向量库，在线时管理员按问题取片段](../../figures/ch07-01-library-rag.png)
 
 ```mermaid
 sequenceDiagram

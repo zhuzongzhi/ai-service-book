@@ -21,13 +21,7 @@
 
 小王提问前，文档已经先走过一遍离线流水线：
 
-```mermaid
-flowchart LR
-    D["上传 PDF"] --> P["解析 + OCR"]
-    P --> C["清洗 + 切块"]
-    C --> E["Embedding 向量化"]
-    E --> V[("向量库")]
-```
+![离线备书流水线：PDF 经解析、切块、Embedding，最后放进向量库](../../figures/ch01-01-doc-pipeline.png)
 
 > 索引是粮草。索引过期或切得稀碎，模型后面就只能「凭感觉编」。
 

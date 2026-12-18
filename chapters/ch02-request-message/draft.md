@@ -34,13 +34,7 @@ Accept: text/event-stream
 }
 ```
 
-```mermaid
-flowchart LR
-    REQ["一个 HTTP 请求"] --> ENV["信封：请求行 + 请求头<br/>鉴权、内容类型、追踪 ID"]
-    REQ --> BODY["信纸：JSON 请求体<br/>model、messages、参数"]
-    ENV --> W1["谁看：网关 / 中间设施<br/>模型根本看不见"]
-    BODY --> W2["谁看：模型<br/>每个字都算 Token"]
-```
+![请求的两层皮：网关翻信封，模型读信纸](../../figures/ch02-01-envelope-letter.png)
 
 所以自定义请求头里塞业务数据等于往快递单背面写小情书——模型收不到，仓库还可能记进日志。
 
